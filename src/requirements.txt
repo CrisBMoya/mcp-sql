@@ -1,0 +1,3 @@
+mcp
+aiomysql
+python-dotenv
